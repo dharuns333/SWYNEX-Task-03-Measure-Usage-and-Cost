@@ -1,0 +1,21 @@
+TASK 3 — USAGE AND COST VALIDATION LOG
+
+Assumption: estimated_cost = storage_gb * unit_cost. Currency and billing period are unspecified.
+
+T01 — Normal input
+Expected: Accept all 24 supplied records and calculate usage/cost
+Observed: Accepted 24 records; 0 missing values; estimated total=4409.00
+Result: PASS
+Evidence: validation-results.csv; usage_cost_output.csv
+
+T02 — Missing or empty input
+Expected: Reject empty input with a clear error
+Observed: valid=False; errors=['Input is empty or missing']
+Result: PASS
+Evidence: validation-results.csv; validation_log.txt
+
+T03 — Constraint violation (negative unit_cost)
+Expected: Reject negative unit_cost
+Observed: valid=False; errors=['unit_cost must be non-negative']
+Result: PASS
+Evidence: validation-results.csv; validation_log.txt

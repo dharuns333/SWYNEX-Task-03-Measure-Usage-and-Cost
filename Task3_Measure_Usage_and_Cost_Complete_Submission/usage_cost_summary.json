@@ -1,0 +1,50 @@
+{
+  "overall": {
+    "records": 24,
+    "total_requests": 111757,
+    "total_storage_gb": 164,
+    "average_requests_per_record": 4656.54,
+    "average_storage_gb_per_record": 6.83,
+    "estimated_cost_total": 4409.0,
+    "average_estimated_cost_per_record": 183.71
+  },
+  "by_component": [
+    {
+      "component": "compute",
+      "records": 7,
+      "requests": 33206,
+      "storage_gb": 39,
+      "estimated_cost": 973
+    },
+    {
+      "component": "network",
+      "records": 7,
+      "requests": 29699,
+      "storage_gb": 54,
+      "estimated_cost": 1448
+    },
+    {
+      "component": "storage",
+      "records": 10,
+      "requests": 48852,
+      "storage_gb": 71,
+      "estimated_cost": 1988
+    }
+  ],
+  "by_environment": [
+    {
+      "environment": "local",
+      "records": 11,
+      "requests": 51163,
+      "storage_gb": 62,
+      "estimated_cost": 1468
+    },
+    {
+      "environment": "preview",
+      "records": 13,
+      "requests": 60594,
+      "storage_gb": 102,
+      "estimated_cost": 2941
+    }
+  ]
+}

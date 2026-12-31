@@ -1,0 +1,4 @@
+component,records,requests,storage_gb,estimated_cost
+compute,7,33206,39,973
+network,7,29699,54,1448
+storage,10,48852,71,1988

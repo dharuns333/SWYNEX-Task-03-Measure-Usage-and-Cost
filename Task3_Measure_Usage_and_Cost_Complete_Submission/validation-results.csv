@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept all 24 supplied records and calculate usage/cost,Accepted 24 records; 0 missing values; estimated total=4409.00,PASS,validation-results.csv; usage_cost_output.csv
+T02,Missing or empty input,Reject empty input with a clear error,valid=False; errors=['Input is empty or missing'],PASS,validation-results.csv; validation_log.txt
+T03,Constraint violation (negative unit_cost),Reject negative unit_cost,valid=False; errors=['unit_cost must be non-negative'],PASS,validation-results.csv; validation_log.txt
